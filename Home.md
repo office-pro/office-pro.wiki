@@ -1,3 +1,10 @@
+Clone the project
+1) First Install Angular-cli
+2) Run command of github clone i.e git clone https://github.com/office-pro/office-pro.git
+3) run npm install
+4) ng serve
+
+
 Here is the setup techniques
 
 1)   install angular-cli
